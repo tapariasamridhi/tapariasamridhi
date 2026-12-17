@@ -46,7 +46,7 @@ Currently building my programming foundations, learning new technologies and wor
 ## GitHub Contributions
 
 <!-- CONTRIBUTIONS:START -->
-Updating contribution count...
+![2026 Contributions](https://img.shields.io/badge/2026%20Contributions-107-2ea44f?style=for-the-badge)
 <!-- CONTRIBUTIONS:END -->
 
 ## 🐍 Contribution Activity
