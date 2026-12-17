@@ -1,0 +1,100 @@
+
+name: Update Contribution Count
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-count:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch contribution count
+        env:
+          GH_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN }}
+          GH_USERNAME: tapariasamridhi
+        run: |
+          python - <<'PY'
+          import os
+          import requests
+          from datetime import datetime, timezone
+
+          year = datetime.now(timezone.utc).year
+          now = datetime.now(timezone.utc).isoformat()
+
+          query = """
+          query($login: String!, $from: DateTime!, $to: DateTime!) {
+            user(login: $login) {
+              contributionsCollection(from: $from, to: $to) {
+                contributionCalendar {
+                  totalContributions
+                }
+              }
+            }
+          }
+          """
+
+          variables = {
+              "login": os.environ["GH_USERNAME"],
+              "from": f"{year}-01-01T00:00:00Z",
+              "to": now
+          }
+
+          response = requests.post(
+              "https://api.github.com/graphql",
+              json={"query": query, "variables": variables},
+              headers={
+                  "Authorization": f"Bearer {os.environ['GH_TOKEN']}"
+              }
+          )
+
+          response.raise_for_status()
+          result = response.json()
+
+          if "errors" in result:
+              raise Exception(result["errors"])
+
+          count = result["data"]["user"][
+              "contributionsCollection"
+          ]["contributionCalendar"]["totalContributions"]
+
+          readme = open("README.md", encoding="utf-8").read()
+
+          start = "<!-- CONTRIBUTIONS:START -->"
+          end = "<!-- CONTRIBUTIONS:END -->"
+
+          badge = (
+              f"![{year} Contributions]"
+              f"(https://img.shields.io/badge/"
+              f"{year}%20Contributions-{count}-2ea44f"
+              f"?style=for-the-badge)"
+          )
+
+          before, remainder = readme.split(start, 1)
+          _, after = remainder.split(end, 1)
+
+          updated = before + start + "\n" + badge + "\n" + end + after
+
+          with open("README.md", "w", encoding="utf-8") as file:
+              file.write(updated)
+
+          print(f"Updated contribution count: {count}")
+          PY
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (
+            git commit -m "Update yearly contribution count" &&
+            git push
+          )
