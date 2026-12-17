@@ -43,9 +43,8 @@ Currently building my programming foundations, learning new technologies and wor
 
 ## Contribution Activity
 
-## Contribution Activity
-
-![GitHub Contributions](https://ghchart.rshah.org/409ba5/tapariasamridhi)
+### Contributions in 2026
+![Contributions](https://img.shields.io/badge/Contributions%20in%202026-115-blue?style=for-the-badge)
 
 ## 🐍 Contribution Activity
 
