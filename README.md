@@ -43,7 +43,9 @@ Currently building my programming foundations, learning new technologies and wor
 
 ## Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=tapariasamridhi&theme=tokyo-night)
+## Contribution Activity
+
+![GitHub Contributions](https://ghchart.rshah.org/409ba5/tapariasamridhi)
 
 ## 🐍 Contribution Activity
 
