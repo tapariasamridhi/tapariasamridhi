@@ -1,6 +1,6 @@
 # Hi, I'm Samridhi Taparia! 👋
 
-### Computer Engineering Student | Aspiring Software Engineer
+### Engineering Student | Aspiring Software Engineer
 
 I'm a second-year engineering student exploring the world of technology, software development and intelligent systems.
 
@@ -13,8 +13,8 @@ Currently building my programming foundations, learning new technologies and wor
 ## 🌱 Currently Learning
 
 - C and C++ programming
-- Python fundamentals
 - Data Structures and Algorithms
+- Python fundamentals
 - Artificial Intelligence and Machine Learning
 - Git and GitHub
 - Open Source Development
