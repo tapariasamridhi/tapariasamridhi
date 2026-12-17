@@ -37,7 +37,7 @@ Currently building my programming foundations, learning new technologies and wor
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tapariasamridhi&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tapariasamridhi&show_icons=true&theme=tokyonight&include_all_commits=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tapariasamridhi&layout=compact&theme=github_dark&hide_border=true)
 
