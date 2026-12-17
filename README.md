@@ -41,9 +41,7 @@ Currently building my programming foundations, learning new technologies and wor
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tapariasamridhi&layout=compact&theme=tokyonight)
 
-## Contribution Activity
-
-## GitHub Contributions
+## Total GitHub Contributions
 
 <!-- CONTRIBUTIONS:START -->
 ![2026 Contributions](https://img.shields.io/badge/2026%20Contributions-107-2ea44f?style=for-the-badge)
@@ -56,7 +54,9 @@ Currently building my programming foundations, learning new technologies and wor
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tapariasamridhi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samridhi-taparia-098073381/)
 
 ---
 
 *Learning, building and growing. One commit at a time. 🌱*
+---
