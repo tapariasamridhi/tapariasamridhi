@@ -7,8 +7,8 @@
 
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#101c2d"/>
-      <stop offset="100%" stop-color="#172f42"/>
+      <stop offset="0%" stop-color="#171923"/>
+      <stop offset="100%" stop-color="#242b35"/>
     </linearGradient>
   </defs>
 
@@ -20,7 +20,7 @@
         font-family="Arial, sans-serif"
         font-size="15"
         letter-spacing="3"
-        fill="#7de5cf">
+        fill="#a3b18a">
     STUDENT · DEVELOPER · OPEN SOURCE CONTRIBUTOR
   </text>
 
@@ -36,7 +36,7 @@
   <!-- Accent underline -->
   <path d="M63 157 Q260 162 455 157"
         fill="none"
-        stroke="#7de5cf"
+        stroke="#a3b18a"
         stroke-width="2.5"
         stroke-linecap="round"/>
 
@@ -63,7 +63,7 @@
         font-family="Georgia, serif"
         font-size="17"
         font-style="italic"
-        fill="#7de5cf">
+        fill="#a3b18a">
     Learning by Building.
   </text>
 
