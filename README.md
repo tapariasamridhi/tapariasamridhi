@@ -1,3 +1,5 @@
+![Samridhi Taparia - AI/ML and Computer Science](docs/assets/banner.svg)
+
 # Hi, I'm Samridhi Taparia! 👋
 
 ### Engineering Student | Aspiring Software Engineer
