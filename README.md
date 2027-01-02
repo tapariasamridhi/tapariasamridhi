@@ -52,7 +52,7 @@ Currently building my programming foundations, learning new technologies and wor
 
 ## 📈 GitHub Activity
 
-![Samridhi's GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=tapariasamridhi&bg_color=101c2d&color=c8d7e6&line=78e8d1&point=a3b18a&area=true&hide_border=true&custom_title=My%20GitHub%20Activity)
+![Samridhi's GitHub Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tapariasamridhi&bg_color=101c2d&color=c8d7e6&line=78e8d1&point=a3b18a&area=true&hide_border=true&custom_title=My%20GitHub%20Activity)
 
 ## 🤝 Connect With Me
 
