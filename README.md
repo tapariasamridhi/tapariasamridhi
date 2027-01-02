@@ -54,11 +54,9 @@ Currently building my programming foundations, learning new technologies and wor
 
 ![Samridhi's GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=tapariasamridhi&bg_color=101c2d&color=c8d7e6&line=78e8d1&point=a3b18a&area=true&hide_border=true&custom_title=My%20GitHub%20Activity)
 
-<!-- ## Total GitHub Contributions
-<!-- ![2026 Contributions](https://img.shields.io/badge/2026%20Contributions-134-2ea44f?style=for-the-badge)
+## 🐍 Contribution Activity
 
-<!-- ## 🐍 Contribution Activity -->
-<!-- ![Contribution Snake](https://raw.githubusercontent.com/tapariasamridhi/tapariasamridhi/output/github-contribution-grid-snake-dark.svg) -->
+![Contribution Snake](https://raw.githubusercontent.com/tapariasamridhi/tapariasamridhi/output/github-contribution-grid-snake-dark.svg)
 
 ## 🤝 Connect With Me
 
